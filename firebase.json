@@ -1,0 +1,13 @@
+{
+"hosting": {
+"site": "snaptemotional",
+"public": "public",
+"trailingSlash": false,
+"rewrites": [
+{
+"source": "/cap.json",
+"destination": "/Cap.json"
+}
+]
+}
+}
