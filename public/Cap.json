@@ -1,13 +1,13 @@
 {
-  "appName": "Comming soon version 7.70.0.77050110",
-  "version": "7.80.0.77050110",
-  "forceUpdate": false,
+  "appName": "please update",
+  "version": "7.70.0.77050110",
+  "forceUpdate": true,
   "updateUrl": "https://bit.ly/4zPDL4F",
-  "btnUpdateText": "Join Now",
-  "btnExitText": "Close",
+  "btnUpdateText": "UPDATE NOW",
+  "btnExitText": "Exit",
   "changelog": [
     "SnapTube Premium",
-    "new version Available Commission ☺️",
+    "amazing colour correction",
     "All Errors fixed 4k playback"
   ]
 }
